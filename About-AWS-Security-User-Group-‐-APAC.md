@@ -1,4 +1,4 @@
-**Introduction to AWS Security User Group - APAC**
+**AWS Security User Group - APAC**
 
 The AWS Security User Group - APAC is a community of IT professionals who are passionate about security in the AWS Cloud. We are here to share ideas, learn from each other, and help you keep your data safe.
 
