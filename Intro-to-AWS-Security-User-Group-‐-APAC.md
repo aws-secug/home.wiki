@@ -37,7 +37,7 @@ Joining our vibrant community is simple and straightforward. Follow these steps 
 
 **Twitter:**
 
-* Follow our Twitter account: [Insert Twitter handle]
+* Follow our Twitter account: @aws_sec_ug_apac
 * Engage with our tweets, share your thoughts, and participate in discussions.
 * By following us, you'll stay updated on the latest news, events, and resources related to AWS data security.
 
