@@ -41,11 +41,6 @@ Joining our vibrant community is simple and straightforward. Follow these steps 
 * Engage with our tweets, share your thoughts, and participate in discussions.
 * By following us, you'll stay updated on the latest news, events, and resources related to AWS data security.
 
-**Discord:**
-
-* Join our Discord server: [Insert Discord server invite link]
-* Create a Discord account or sign in to your existing account.
-* Once you've joined the server, you can connect with other members in real-time, participate in text and voice channels, and access exclusive resources.
 
 Regardless of your preferred platform, we encourage you to join our community and become an active participant in our discussions, events, and initiatives. Together, we can foster a thriving environment where knowledge is shared, experiences are exchanged, and best practices are developed for data security in the AWS Cloud.
 
