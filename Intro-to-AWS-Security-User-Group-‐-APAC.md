@@ -23,7 +23,7 @@ Membership in the AWS Security User Group - APAC is open to all IT professionals
 Joining our vibrant community is simple and straightforward. Follow these steps to become a part of our thriving network of data security enthusiasts:
 
 **Meetup:**
-* Visit our Meetup page: [Insert Meetup page URL]
+* Visit our Meetup page: https://www.meetup.com/aws-security-user-group-apac/
 * Click on the "Join" button.
 * Create a Meetup account or sign in to your existing account.
 * Once you've joined the group, you'll receive notifications about upcoming events and discussions.
