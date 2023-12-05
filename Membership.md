@@ -1,0 +1,3 @@
+General Member
+Contributor/Volunteer
+Speaker
