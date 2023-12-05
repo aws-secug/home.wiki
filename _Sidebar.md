@@ -13,7 +13,7 @@
 
 **[Documentation](https://github.com/aws-secug/home/wiki/Documentation)**
 
-**[Whitepaper](#)**
+**[Whitepaper](https://github.com/aws-secug/home/wiki/Whitepaper)**
 
 **[Blogs](https://github.com/aws-secug/home/wiki/Blogs)**
 
