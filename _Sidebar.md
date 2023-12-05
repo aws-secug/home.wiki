@@ -1,7 +1,7 @@
 
 **[Introduction](https://github.com/aws-secug/home/wiki/Intro-to-AWS-Security-User-Group-%E2%80%90-APAC)**
 
-**[Membership](#)**
+**[Membership](https://github.com/aws-secug/home/wiki/Membership)**
 
    * Topics Covered
    * Benefits
@@ -11,12 +11,12 @@
    * Upcoming Event
    * Past Events
 
-**[Documentation](#)**
+**[Documentation](https://github.com/aws-secug/home/wiki/Documentation)**
 
 **[Whitepaper](#)**
 
-**[Blogs](#)**
+**[Blogs](https://github.com/aws-secug/home/wiki/Blogs)**
 
-**[Tools](#)**
+**[Tools](https://github.com/aws-secug/home/wiki/Tools)**
 
-**[People](#)**
+**[People](https://github.com/aws-secug/home/wiki/People)**
