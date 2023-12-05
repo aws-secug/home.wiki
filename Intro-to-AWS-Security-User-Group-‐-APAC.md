@@ -30,7 +30,8 @@ Joining our vibrant community is simple and straightforward. Follow these steps 
 
 **LinkedIn:**
 
-* Visit our LinkedIn group page: [Insert LinkedIn group page URL]
+* Visit our LinkedIn group page: https://www.linkedin.com/groups/14354539/
+* Visit our LinkedIn page:
 * Click on the "Request to Join" button.
 * In the request message, briefly introduce yourself and your interest in joining the group.
 * Once your request is approved, you'll be able to participate in group discussions and connect with other members.
