@@ -2,7 +2,7 @@
 
 Welcome to the AWS Security User Group APAC Documentation, your go-to resource for navigating the dynamic landscape of Amazon Web Services (AWS) security in the Asia-Pacific region. This collaborative platform is designed to empower security professionals, enthusiasts, and AWS users with comprehensive insights, best practices, and the latest updates in cloud security. J Let's strengthen our collective understanding of AWS security to foster a secure and resilient cloud environment for businesses across Asia-Pacific.
 
-#Security, Identity, & Compliance
+# Security, Identity, & Compliance
 
 1. [AWS Artifact](https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html): AWS Artifact is a web service that enables you to download AWS security and compliance documents such as ISO certifications and SOC reports. 
 
