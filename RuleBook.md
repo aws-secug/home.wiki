@@ -2,4 +2,7 @@
 
 # Code Of Conduct
 
-# Types of Member
+# Membership
+
+### Types of Member - Member of Technical Committee... - Criteria, R&R
+### Benefits
