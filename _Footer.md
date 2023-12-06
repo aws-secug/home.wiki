@@ -1,0 +1,1 @@
+Join us [Meetup ](https://www.meetup.com/aws-security-user-group-apac/) || [LinkedIn](https://www.linkedin.com/groups/14352594/) || [Twitter](https://twitter.com/aws_sec_ug_apac) 
