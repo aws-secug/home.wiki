@@ -33,5 +33,9 @@
 
 # Membership
 
-### Types of Member - Member of Technical Committee... - Criteria, R&R
+### Member of Technical Committee
+
+ - Criteria
+ - Role & Responsibility
+
 ### Benefits
