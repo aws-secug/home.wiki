@@ -1,1 +1,2 @@
-[[Introduction Page|introduction-page]]
+# Rules 
+-- These are the rules of the group
