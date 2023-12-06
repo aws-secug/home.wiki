@@ -1,1 +1,1 @@
-Welcome to the home wiki!
+[[Introduction Page|introduction-page]]
