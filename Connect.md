@@ -1,7 +1,7 @@
 
 Joining our vibrant community is simple and straightforward. Follow these steps to become a part of our thriving network of data security enthusiasts:
 
-# Meetup.com
+# Meetup
 * Visit our Meetup page: https://www.meetup.com/aws-security-user-group-apac/
 * Click on the "Join" button.
 * Create a Meetup account or sign in to your existing account.
@@ -21,7 +21,7 @@ Joining our vibrant community is simple and straightforward. Follow these steps 
 * Engage with our tweets, share your thoughts, and participate in discussions.
 * By following us, you'll stay updated on the latest news, events, and resources related to AWS cloud security.
 
-# Youtube.com
+# Youtube
 
 * Visit our YouTube channel page: https://www.youtube.com/@AWS_Security_UG_APAC
 * Click on the "subscribe" button.
