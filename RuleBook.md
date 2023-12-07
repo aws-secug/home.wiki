@@ -59,14 +59,29 @@
 
 ### Member of Technical Committee
 
- - Role & Responsibility
+ **Role & Responsibility**
+
+* Content creation and delivery: Develop and deliver presentations, workshops, and other technical content related to their area of expertise within AWS security.
+* Technical expertise: Provide technical guidance and support to user group members on various AWS security topics.
+* Community engagement: Actively participate in user group discussions, forums, and events to share knowledge and collaborate with other members.
+* Staying current: Stay updated on the latest AWS security features, best practices, and emerging threats, and share this knowledge with the user group.
+* Mentorship and guidance: Provide mentorship and guidance to new user group members, helping them navigate the AWS security landscape.
+* Collaboration: Work collaboratively with other Technical Committee members to develop and deliver comprehensive content and programming for the user group.
 
 
- - Criteria
+**Criteria**
 
 ### Member of Social Media & Marketing Committee
 
- - Role & Responsibility
+ **Role & Responsibility**
+
+* Social media management: Develop and implement a social media strategy to promote the user group's activities, events, and content across various platforms (e.g., Twitter, LinkedIn, Facebook).
+* Content creation: Create engaging social media content, including posts, graphics, videos, and other multimedia formats, to increase user engagement and brand awareness.
+* Community management: Foster a vibrant online community by responding to comments and messages, participating in discussions, and addressing user concerns.
+* Campaign development and execution: Develop and execute social media campaigns to promote specific initiatives, events, or sponsorships.
+* Marketing and communications: Collaborate with other committee members to develop and implement comprehensive marketing and communications strategies to attract new members and sponsors.
+* Data analysis and reporting: Track and analyze social media performance metrics to measure the effectiveness of campaigns and content strategies.
+* Stay updated: Maintain awareness of emerging social media trends and best practices to ensure the user group's online presence remains relevant and effective.
 
 
  - Criteria
