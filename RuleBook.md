@@ -96,15 +96,20 @@
 * Quality control and evaluation: Ensure the quality and effectiveness of educational and training programs through regular evaluation and feedback mechanisms.
 * Collaboration with other committees: Collaborate with other committees, such as the Technical Committee and the Content Committee, to ensure consistency and alignment of educational resources with user needs.
 
- **Criteria **
+ **Criteria**
 
 ### Member of Recognition and Awards Committee
 
  **Role & Responsibility**
 
+* Developing and maintaining award categories: Defining the criteria and categories for recognizing outstanding contributions to the user group and the broader cloud security community.
+* Nominations and application review: Soliciting nominations for awards, reviewing submitted applications, and verifying eligibility of nominees.
+* Selection process: Evaluating nominees based on established criteria, conducting interviews if necessary, and recommending award recipients to the user group leadership.
+* Award ceremony and recognition: Organizing and managing the award ceremony, preparing award presentations, and promoting the achievements of award recipients.
+* Maintaining records and documentation: Maintaining accurate records of award applications, nominations, and selection decisions for future reference.
+* Promoting the awards program: Raising awareness of the recognition and awards program within the user group and the broader community.
 
-
- **Criteria **
+ **Criteria**
 
 
 ## Benefits
