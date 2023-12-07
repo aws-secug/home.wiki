@@ -35,10 +35,12 @@
 
 ### Member of Organizing Committee
 
- - Role & Responsibility
+ **Role & Responsibility**
 
+- Setting the vision and direction for the user group, developing strategic plans, and overseeing the activities of other committees.
+- Responsible for overall coordination and planning of events, meetups, and activities.
 
- - Criteria
+ **Criteria**
 
 ### Member of Content Committee
 
