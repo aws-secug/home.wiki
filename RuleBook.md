@@ -86,17 +86,25 @@
 
 ### Member of the Education and Training Committee
 
- - Role & Responsibility
+ **Role & Responsibility**
 
+* Curriculum development: Develop and maintain high-quality educational and training content on cloud security topics relevant to the APAC region.
+* Workshop and training program creation: Design and deliver engaging workshops, training sessions, and other learning opportunities for user group members.
+* Training materials preparation: Create and maintain training materials such as slides, handouts, and online resources for various learning formats.
+* Speaker and trainer management: Identify and invite expert speakers and trainers to deliver educational sessions for the user group.
+* Learning needs assessment: Identify the learning needs and skill gaps of user group members and develop programs that address them.
+* Quality control and evaluation: Ensure the quality and effectiveness of educational and training programs through regular evaluation and feedback mechanisms.
+* Collaboration with other committees: Collaborate with other committees, such as the Technical Committee and the Content Committee, to ensure consistency and alignment of educational resources with user needs.
 
- - Criteria 
+ **Criteria **
 
 ### Member of Recognition and Awards Committee
 
- - Role & Responsibility
+ **Role & Responsibility**
 
 
- - Criteria 
+
+ **Criteria **
 
 
 ## Benefits
