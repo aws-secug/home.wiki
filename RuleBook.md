@@ -68,11 +68,12 @@
 
  - Criteria 
 
-### Member of the Documentation and Resources Committee:
+### Member of Recognition and Awards Committee
 
  - Role & Responsibility
 
 
  - Criteria 
 
-### Benefits
+
+## Benefits
