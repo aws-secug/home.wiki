@@ -33,6 +33,23 @@
 
 # Membership
 
+
+**Calling All Cloud Security Champions: Join the AWS Security User Group APAC!**
+
+**Are you passionate about cloud security?** Do you want to connect with other like-minded individuals, learn from industry experts, and contribute to a thriving community? **Then look no further than the AWS Security User Group APAC (ASUG APAC)!**
+
+ASUG APAC is a dynamic and supportive community dedicated to promoting cloud security best practices and knowledge sharing across the Asia Pacific region. With a diverse membership of cloud architects, security professionals, and enthusiasts, ASUG APAC offers a unique platform for you to:
+
+* **Connect with peers:** Expand your network, build relationships with other cloud security professionals, and learn from their experiences.
+* **Learn from experts:** Attend regular meetings, workshops, and webinars featuring leading industry experts and AWS security specialists.
+* **Stay up-to-date:** Gain access to the latest cloud security trends, best practices, and insights through exclusive content and resources.
+* **Contribute to the community:** Share your own knowledge and expertise, participate in discussions, and help others on their cloud security journey.
+* **Make a difference:** Play a key role in shaping the future of cloud security in the APAC region.
+
+But that's not all! ASUG APAC is also looking for passionate individuals to join its various committees and help drive the group's success. 
+
+Here are the exciting opportunities available:
+
 ### Member of Organizing Committee
 
  **Role & Responsibility**
