@@ -7,7 +7,7 @@ Joining our vibrant community is simple and straightforward. Follow these steps 
 * Create a Meetup account or sign in to your existing account.
 * Once you've joined the group, you'll receive notifications about upcoming events and discussions.
 
-# LinkedIn:
+# LinkedIn
 
 * Visit our LinkedIn group page: https://www.linkedin.com/groups/14352594/
 * Visit our LinkedIn page:
@@ -15,7 +15,7 @@ Joining our vibrant community is simple and straightforward. Follow these steps 
 * In the request message, briefly introduce yourself and your interest in joining the group.
 * Once your request is approved, you'll be able to participate in group discussions and connect with other members.
 
-# Twitter:
+# Twitter
 
 * Follow our Twitter account: @aws_sec_ug_apac
 * Engage with our tweets, share your thoughts, and participate in discussions.
