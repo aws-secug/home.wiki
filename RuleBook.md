@@ -77,3 +77,37 @@
 
 
 ## Benefits
+
+Being a member of the Organizing Committee for the AWS Security User Group APAC comes with several benefits, offering both personal and professional growth.
+
+* **Leadership Experience:** Gain hands-on experience in leadership roles by contributing to the planning and execution of community events.
+
+* **Professional Development:** Enhance organizational and project management skills by coordinating logistics, managing budgets, and overseeing event execution.
+
+* **Networking Opportunities:** Connect with professionals in the AWS security field, including expert speakers, community leaders, and fellow committee members.
+
+* **Knowledge Expansion:** Stay informed about the latest trends and developments in AWS security by working closely with experts and participating in relevant events.
+
+* **Team Collaboration:** Develop teamwork and collaboration skills by working closely with other committee members and collaborating with different committees.
+
+* **Community Impact:** Contribute directly to the growth and success of the AWS Security User Group APAC, making a positive impact on the community.
+
+* **Skill Diversification:** Gain exposure to a variety of skills, from event planning and coordination to communication and leadership.
+
+* **Visibility and Recognition:** Be recognized for your contributions within the community through announcements, acknowledgment, and potential badges or awards.
+
+* **Professional Connections:** Build relationships with industry professionals, potential employers, and fellow enthusiasts within the AWS security community.
+
+* **Access to Resources:** Gain access to valuable resources, including AWS experts, educational materials, and networking opportunities.
+
+* **Resume Enhancement:** Add committee membership and related responsibilities to your resume, showcasing your commitment to professional development and community engagement.
+
+* **Personal Growth:** Experience personal growth through challenges, successes, and learning opportunities within a collaborative community setting.
+
+* **Training Opportunities:** Access training sessions, workshops, and resources that may be organized specifically for committee members.
+
+* **Contributions to Content:** Contribute to the creation of engaging and informative content for the community, showcasing your expertise in AWS security.
+
+* **Impact on Community Culture:** Contribute to shaping the culture and atmosphere of the community, ensuring it remains positive, inclusive, and aligned with its goals.
+
+Being a part of the Organizing Committee is not just about organizing events but also about playing a key role in building and fostering a thriving community. It's an opportunity to make a lasting impact while developing valuable skills and connections along the way.
