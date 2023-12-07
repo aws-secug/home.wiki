@@ -44,10 +44,16 @@
 
 ### Member of Content Committee
 
- - Role & Responsibility
+ **Role & Responsibility**
 
+- Identifying, acquiring, and developing high-quality content on cloud security topics relevant to the APAC region.
+- Curates and develops content for events, blog posts, and other community communications.
+- Content review and editing: Ensuring the accuracy, clarity, and relevance of all content presented to the user group.
+- Content marketing and promotion: Promoting user group content through social media, email newsletters, and other channels.
+- Content analysis and feedback: Monitoring user engagement and analyzing feedback to improve the quality and relevance of future content.
+- Collaboration with other committees: Working with other committees, such as the Organizing Committee and the Marketing & Communications Committee, to ensure seamless integration and promotion of content.
 
- - Criteria
+ **Criteria**
 
 ### Member of Technical Committee
 
