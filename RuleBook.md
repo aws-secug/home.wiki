@@ -33,9 +33,46 @@
 
 # Membership
 
-### Member of Technical Committee
+### Member of Organizing Committee
+
+ - Role & Responsibility
+
 
  - Criteria
+
+### Member of Content Committee
+
  - Role & Responsibility
+
+
+ - Criteria
+
+### Member of Technical Committee
+
+ - Role & Responsibility
+
+
+ - Criteria
+
+### Member of Social Media & Marketing Committee
+
+ - Role & Responsibility
+
+
+ - Criteria
+
+### Member of the Education and Training Committee
+
+ - Role & Responsibility
+
+
+ - Criteria 
+
+### Member of the Documentation and Resources Committee:
+
+ - Role & Responsibility
+
+
+ - Criteria 
 
 ### Benefits
