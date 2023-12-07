@@ -68,8 +68,7 @@
 * Mentorship and guidance: Provide mentorship and guidance to new user group members, helping them navigate the AWS security landscape.
 * Collaboration: Work collaboratively with other Technical Committee members to develop and deliver comprehensive content and programming for the user group.
 
-
-**Criteria**
+ **Criteria**
 
 ### Member of Social Media & Marketing Committee
 
@@ -83,8 +82,7 @@
 * Data analysis and reporting: Track and analyze social media performance metrics to measure the effectiveness of campaigns and content strategies.
 * Stay updated: Maintain awareness of emerging social media trends and best practices to ensure the user group's online presence remains relevant and effective.
 
-
- - Criteria
+ **Criteria**
 
 ### Member of the Education and Training Committee
 
