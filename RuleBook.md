@@ -37,8 +37,10 @@
 
  **Role & Responsibility**
 
-- Setting the vision and direction for the user group, developing strategic plans, and overseeing the activities of other committees.
-- Responsible for overall coordination and planning of events, meetups, and activities.
+- Overall leadership and direction: Setting the vision and direction for the user group, developing strategic plans, and overseeing the activities of other committees.
+- Membership management: Recruiting new members, managing membership records, and fostering a welcoming and inclusive community
+- Partnerships and sponsorships: Building relationships with relevant organizations and securing sponsorships to support the user group's activities.
+- Financial management: Budgeting, tracking expenses, and ensuring the financial sustainability of the user group.
 
  **Criteria**
 
