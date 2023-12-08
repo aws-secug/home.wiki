@@ -10,6 +10,8 @@ Amit is not just a practitioner but also a thought leader, actively engaging in 
 
 ### [Sriram Ramakrishnan]( https://www.linkedin.com/in/sriramrkris/)
 
+25+ years in Software development and architecture | Ex-Salesforce , Ex-Singtel, Ex-Ericsson | AWS Certified | GCP Certified | Salesforce Certified | Blockchain Certified | Certified SAFe 5 Agilist & Scrum Master
+
 ### [Mintu Patel](https://www.linkedin.com/in/mintu-patel-419553154/)
 
 # Committee Members
