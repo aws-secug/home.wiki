@@ -50,16 +50,28 @@ But that's not all! ASUG APAC is also looking for passionate individuals to join
 
 Here are the exciting opportunities available:
 
+### Member of Leadership Committee
+
+ **Role & Responsibility**
+
+* Strategic direction and planning: Develop and implement a long-term vision and strategic plan for the user group, ensuring its continued growth and relevance.
+* Leadership and guidance: Provide leadership and guidance to the user group, setting priorities, delegating tasks, and ensuring the effective functioning of all committees.
+* Membership growth and engagement: Develop and implement strategies to attract new members, increase engagement, and foster a vibrant and inclusive community.
+* Financial oversight and management: Oversee the user group's finances, ensuring responsible budgeting, resource allocation, and financial sustainability.
+* Governance and compliance: Ensure compliance with relevant regulations and policies, and maintain ethical and transparent operations.
+* Relationship building and partnerships: Build and maintain relationships with key stakeholders, including AWS, sponsors, industry partners, and other user groups.
+* Representation and advocacy: Represent the user group at relevant industry events and conferences, advocating for the interests of the cloud security community in the APAC region.
+* Communication and transparency: Communicate effectively with the user group membership, keeping them informed about developments, decisions, and future plans.
+
 ### Member of Organizing Committee
 
  **Role & Responsibility**
 
-- Overall leadership and direction: Setting the vision and direction for the user group, developing strategic plans, and overseeing the activities of other committees.
 - Membership management: Recruiting new members, managing membership records, and fostering a welcoming and inclusive community
 - Partnerships and sponsorships: Building relationships with relevant organizations and securing sponsorships to support the user group's activities.
 - Financial management: Budgeting, tracking expenses, and ensuring the financial sustainability of the user group.
 
- **Criteria**
+ 
 
 ### Member of Content Committee
 
@@ -72,7 +84,7 @@ Here are the exciting opportunities available:
 - Content analysis and feedback: Monitoring user engagement and analyzing feedback to improve the quality and relevance of future content.
 - Collaboration with other committees: Working with other committees, such as the Organizing Committee and the Marketing & Communications Committee, to ensure seamless integration and promotion of content.
 
- **Criteria**
+
 
 ### Member of Technical Committee
 
@@ -85,7 +97,7 @@ Here are the exciting opportunities available:
 * Mentorship and guidance: Provide mentorship and guidance to new user group members, helping them navigate the AWS security landscape.
 * Collaboration: Work collaboratively with other Technical Committee members to develop and deliver comprehensive content and programming for the user group.
 
- **Criteria**
+ 
 
 ### Member of Social Media & Marketing Committee
 
@@ -99,7 +111,7 @@ Here are the exciting opportunities available:
 * Data analysis and reporting: Track and analyze social media performance metrics to measure the effectiveness of campaigns and content strategies.
 * Stay updated: Maintain awareness of emerging social media trends and best practices to ensure the user group's online presence remains relevant and effective.
 
- **Criteria**
+
 
 ### Member of the Education and Training Committee
 
@@ -113,7 +125,7 @@ Here are the exciting opportunities available:
 * Quality control and evaluation: Ensure the quality and effectiveness of educational and training programs through regular evaluation and feedback mechanisms.
 * Collaboration with other committees: Collaborate with other committees, such as the Technical Committee and the Content Committee, to ensure consistency and alignment of educational resources with user needs.
 
- **Criteria**
+ 
 
 ### Member of Recognition and Awards Committee
 
@@ -126,7 +138,6 @@ Here are the exciting opportunities available:
 * Maintaining records and documentation: Maintaining accurate records of award applications, nominations, and selection decisions for future reference.
 * Promoting the awards program: Raising awareness of the recognition and awards program within the user group and the broader community.
 
- **Criteria**
 
 
 ## Benefits
