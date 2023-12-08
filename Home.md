@@ -18,7 +18,7 @@ The AWS Security User Groups APAC can cover a diverse range of topics to cater t
 
 **Data Security:** Strategies for securing data in transit and at rest, encryption methods, and data protection in AWS.
 
-**Infrastructure Security:**Best practices for securing EC2 instances, VPCs, and other infrastructure components.
+**Infrastructure Security:** Best practices for securing EC2 instances, VPCs, and other infrastructure components.
 
 **AWS Key Management Service (KMS):** Managing encryption keys, integrating KMS with other AWS services, and implementing key rotation.
 
