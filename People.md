@@ -2,7 +2,15 @@
 
 # Leadership
 
+### [Amit Gautam](https://www.linkedin.com/in/amit-gautam-0b6356a1/) 
 
+Introducing Amit Gautam, a seasoned professional with over 20 years of invaluable experience in the technology industry. As the founder of Abluva and with a distinguished background that includes prominent roles at Oracle and Amdocs, Amit brings a wealth of expertise to the table. His contributions extend beyond the corporate realm, having secured multiple US patents and earned recognition as an International 40 Innovator under 40 Awardee.
+
+Amit is not just a practitioner but also a thought leader, actively engaging in the tech community as an IEEE reviewer and a dedicated member of the TMForum. His commitment to innovation and knowledge-sharing is further exemplified by his role as a key supporter of the AWS Security User Group in the APAC region. Amit's vision and leadership promise to enrich this community with insights, best practices, and a collaborative spirit, making the AWS Security User Group APAC an essential hub for AWS enthusiasts and security professionals alike.
+
+### [Sriram Ramakrishnan]( https://www.linkedin.com/in/sriramrkris/)
+
+### [Mintu Patel](https://www.linkedin.com/in/mintu-patel-419553154/)
 
 # Committee Members
 
