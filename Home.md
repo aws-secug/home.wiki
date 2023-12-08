@@ -9,3 +9,5 @@ We hold regular meetings and events, including presentations by experts on cloud
 **Who Should Join**
 
 Membership in the AWS Security User Group - APAC is open to all IT professionals who are interested in Cloud security in the AWS Cloud. We have members from a variety of organizations, including startups, enterprises, and government agencies.
+
+## Topics Covered
