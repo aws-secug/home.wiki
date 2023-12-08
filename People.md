@@ -10,7 +10,9 @@ Amit is not just a practitioner but also a thought leader, actively engaging in 
 
 ### [Sriram Ramakrishnan]( https://www.linkedin.com/in/sriramrkris/)
 
-25+ years in Software development and architecture | Ex-Salesforce , Ex-Singtel, Ex-Ericsson | AWS Certified | GCP Certified | Salesforce Certified | Blockchain Certified | Certified SAFe 5 Agilist & Scrum Master
+Meet Sriram Ramakrishnan, a seasoned veteran with an impressive track record spanning over 25 years in the realm of software development and architecture. Having navigated through diverse roles, Sriram brings a wealth of experience from his stints at major industry players such as Salesforce, Singtel, and Ericsson. His extensive expertise is not confined to a single domain, as evidenced by his certifications across leading cloud platforms, including AWS and GCP, as well as his proficiency in Salesforce and blockchain technologies. This multifaceted skill set positions Sriram as a versatile professional capable of navigating the complexities of modern IT landscapes.
+
+With a commitment to staying at the forefront of industry best practices, Sriram is not only an AWS Certified professional but also holds certifications in GCP and Salesforce. His dedication to fostering agility and efficiency is underlined by his qualifications as a Certified SAFe 5 Agilist and Scrum Master. Sriram's strategic mindset, combined with his technical prowess, makes him a valuable asset in any software development and architecture endeavor, promising a holistic approach that seamlessly integrates cutting-edge technologies with agile methodologies.
 
 ### [Mintu Patel](https://www.linkedin.com/in/mintu-patel-419553154/)
 
