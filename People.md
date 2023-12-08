@@ -16,6 +16,10 @@ With a commitment to staying at the forefront of industry best practices, Sriram
 
 ### [Mintu Patel](https://www.linkedin.com/in/mintu-patel-419553154/)
 
+Introducing Mintu Patel, a dynamic professional with 3 years of dedicated experience serving as the Compliance & Security Lead at Abluva. Mintu's expertise lies in the critical domains of compliance and security, where he plays a pivotal role in ensuring robust and secure systems for Abluva. With a keen eye for identifying vulnerabilities, Mintu has earned recognition as a proficient bug hunter, contributing to the enhancement of system resilience.
+
+Mintu's commitment to staying at the forefront of technology is evident through his certifications. As a Certified AWS Cloud Practitioner, he demonstrates proficiency in cloud services, while his Certified AppSec Practitioner (CAP) and Certified Practical Ethical Hacking credentials from TCM Academy underscore his dedication to ensuring application security through ethical means. Additionally, Mintu's contribution to the field extends beyond the corporate realm, with multiple research papers showcasing his commitment to advancing knowledge and best practices in compliance and security
+
 # Committee Members
 
 
