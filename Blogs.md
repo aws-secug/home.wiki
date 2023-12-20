@@ -24,4 +24,17 @@ We hope you will find this section informative and useful. Please feel free to j
 
 ## Security
 
+* [A curated list of awesome cloud security blogs, podcasts, standards, projects, and examples.](https://github.com/Funkmyster/awesome-cloud-security)
+* [Curated list of links, references, books videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices etc. which are related to AWS Security](https://github.com/jassics/awesome-aws-security)
+* [Awesome list for cloud security related projects](https://github.com/RyanJarv/awesome-cloud-sec)
+* [Awesome curate list of cyber security penetration testing tools for Cloud Security mainly AWS/Azure/Google](https://github.com/NextSecurity/Awesome-Cloud-Security)
+
 ## General
+
+* [ A curated list of awesome AWS libraries, open source repos, guides, blogs, and other resources.](https://project-awesome.org/donnemartin/awesome-aws)
+* [A curated list of awesome Amazon Web Services (AWS) libraries, open-source repos, guides, blogs, and other resources. Featuring the Fiery Meter of AWSome.](https://github.com/donnemartin/awesome-aws)
+* [A curated list of awesome things related to SaaS on AWS.](https://github.com/aws-samples/awesome-saas-on-aws)
+* [Curated list of AWS Amplify Resources](https://github.com/dabit3/awesome-aws-amplify)
+* [A curated list of references for Amazon SageMaker](https://github.com/aws-samples/awesome-sagemaker)
+* [ λ A curated list of awesome AWS Lambda Layers](https://github.com/mthenw/awesome-layers)
+* [Curated list of AWS AppSync Resources](https://github.com/dabit3/awesome-aws-appsync)
