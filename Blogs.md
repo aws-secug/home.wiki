@@ -18,12 +18,25 @@ We hope you will find this section informative and useful. Please feel free to j
 
 ## AWS
 
+* [Four use cases for GuardDuty Malware Protection On-demand malware scan](https://aws.amazon.com/blogs/security/four-use-cases-for-guardduty-malware-protection-on-demand-malware-scan/)
+* [Security at multiple layers for web-administered apps](https://aws.amazon.com/blogs/security/security-at-multiple-layers-for-web-administered-apps/)
+* [Automate and enhance your code security with AI-powered services](https://aws.amazon.com/blogs/security/automate-and-enhance-your-code-security-with-ai-powered-services/)
+* [How to create an AMI hardening pipeline and automate updates to your ECS instance fleet](https://aws.amazon.com/blogs/security/how-to-create-an-ami-hardening-pipeline-and-automate-updates-to-your-ecs-instance-fleet/)
+* [How to use chaos engineering in incident response](https://aws.amazon.com/blogs/security/how-to-use-chaos-engineering-in-incident-response/)
+* 
+
 ## Others
+
+* [AWS Security Best Practices: A Guide for Developers](https://medium.com/@babanin.nikitaa/aws-security-best-practices-a-guide-for-developers-f5b97116a0c3)  Author:[Nikita Babina](https://medium.com/@babanin.nikitaa)
+* [Enhancing AWS GuardDuty Alerts with GuardDutyInsightfulAlerts](https://medium.com/aws-tip/enhancing-aws-guardduty-alerts-with-guarddutyinsightfulalerts-b7e806518a20) Author: [Adan](https://medium.com/@adan.alvarez)
+* [Protect Amazon Connect from viruses and malware by scanning attachments](https://cloudonaut.io/protect-amazon-connect-from-viruses-and-malware-by-scanning-attachments/) Author: [Michael Wittig](https://www.linkedin.com/in/michael-wittig)
+
 
 # Awesome Github
 
 ## Security
 
+* [14 Best AWS Security Tools and Services for 2023](https://sonraisecurity.com/blog/aws-security-tools/)
 * [A curated list of awesome cloud security blogs, podcasts, standards, projects, and examples.](https://github.com/Funkmyster/awesome-cloud-security)
 * [Curated list of links, references, books videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices etc. which are related to AWS Security](https://github.com/jassics/awesome-aws-security)
 * [Awesome list for cloud security related projects](https://github.com/RyanJarv/awesome-cloud-sec)
