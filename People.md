@@ -18,3 +18,13 @@
 
 
 # Speakers
+
+**Express Your Interest:**
+
+If you're interested in being a speaker for our upcoming meetups, please fill out the Speaker Interest [Form](https://forms.gle/6GEP4KBAiGdo8Ag9A). We welcome speakers from diverse backgrounds and experiences!
+
+**What We're Looking For:**
+
+* Topics related to AWS Security
+* Varied presentation formats (lecture, workshop, panel discussion, etc.)
+* Enthusiastic individuals passionate about sharing knowledge
