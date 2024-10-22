@@ -16,10 +16,18 @@
 
 # Committee Members
 
+Team Members info will be soon update
 
 # Speakers
 
-**Express Your Interest:**
+### [Abhijit Powar](https://www.linkedin.com/in/abhijit-powar-16b89011)
+
+Abhijit Powar is the Vertical Head of AWS Security at CloudThat, with extensive expertise in cloud security, governance, and compliance. With years of experience leading security initiatives for cloud environments, he has helped numerous organizations secure their AWS infrastructure. Abhijit is passionate about sharing his knowledge on cloud security best practices and emerging trends, making him an insightful and engaging speaker for our community.
+
+Thank you for sharing your expertise at [ AWS Security UG APAC || October 2024 Meetup](https://www.meetup.com/aws-security-user-group-apac/events/303724247/).
+
+
+# Call For Speaker
 
 If you're interested in being a speaker for our upcoming meetups, please fill out the Speaker Interest [Form](https://forms.gle/6GEP4KBAiGdo8Ag9A). We welcome speakers from diverse backgrounds and experiences!
 
