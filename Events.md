@@ -4,6 +4,10 @@ Step into the heart of innovation and knowledge-sharing with the AWS Security Us
 
 # Upcoming Events
 
-* Meetup-1: [Data Security and Privacy](https://www.meetup.com/aws-security-user-group-apac/events/297828157/)
+* Meetup-3: [AWS Security UG APAC || December 2024 Meetup](https://www.meetup.com/aws-security-user-group-apac/events/304140375/)
+
 
 # Past Events
+
+* Meetup-1: [Data Security and Privacy](https://www.meetup.com/aws-security-user-group-apac/events/297828157/)
+* Meetup-2: [AWS Security UG APAC || October 2024 Meetup](https://www.meetup.com/aws-security-user-group-apac/events/303724247/)
