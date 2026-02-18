@@ -1,51 +1,107 @@
-**AWS Security User Group - APAC**
+# AI & Cybersecurity User Group – APAC
 
-The AWS Security User Group - APAC is a community dedicated to fostering knowledge exchange, networking, and collaboration among professionals and enthusiasts passionate about AWS security.  Whether you're an experienced AWS user or just starting your journey, our group provides a welcoming space for learning, sharing experiences, and connecting with like-minded individuals.
+The **AI & Cybersecurity User Group – APAC** is a community dedicated to fostering knowledge exchange, networking, and collaboration among professionals passionate about AI security and modern cybersecurity practices.
 
-**What We Do**
+Whether you're an experienced security professional or just starting your journey in AI, cloud, or cybersecurity, our group provides a welcoming space to learn, share experiences, and connect with like-minded individuals across the APAC region.
 
-We hold regular meetings and events, including presentations by experts on cloud security in the AWS Cloud, panel discussions on trending topics in cloud security, and hands-on workshops. We also have a Meetup channel where you can connect with other members and ask questions.
+---
 
-**Who Should Join**
+## 🚀 What We Do
 
-Membership in the AWS Security User Group - APAC is open to all IT professionals who are interested in Cloud security in the AWS Cloud. We have members from a variety of organizations, including startups, enterprises, and government agencies.
+We host regular meetups and events, including:
 
-## Topics Covered
+* 🎤 Expert talks on cybersecurity and AI security
+* 🧠 Panel discussions on emerging threats and trends
+* 🛠️ Hands-on technical workshops
+* 📚 Real-world case studies
+* 🤝 Networking opportunities
 
-The AWS Security User Groups APAC can cover a diverse range of topics to cater to the interests and needs of its members. Here are topic areas that can be covered in our meetups, workshops, and discussions:
+Our focus is on **practical, real-world security challenges** across cloud environments, AI/ML systems, and modern infrastructure.
 
-**Identity and Access Management (IAM):** Best practices for IAM configuration, role-based access control, and securing user credentials.
+---
 
-**Data Security:** Strategies for securing data in transit and at rest, encryption methods, and data protection in AWS.
+## 👥 Who Should Join
 
-**Infrastructure Security:** Best practices for securing EC2 instances, VPCs, and other infrastructure components.
+This community is open to:
 
-**AWS Key Management Service (KMS):** Managing encryption keys, integrating KMS with other AWS services, and implementing key rotation.
+* Security Engineers
+* Cloud Architects
+* AI/ML Engineers
+* Privacy & Governance Professionals
+* Threat Intelligence Analysts
+* DevSecOps Practitioners
+* Students and security enthusiasts
 
-**Logging and Monitoring:** Utilizing AWS CloudWatch, CloudTrail, and other monitoring tools for effective security monitoring.
+Members come from startups, enterprises, research organizations, and public sector institutions across APAC.
 
-**Incident Response and Forensics:** Developing incident response plans, conducting forensics in AWS environments, and learning from real-world incidents.
+---
 
-**Serverless Security:** Security considerations and best practices for AWS Lambda functions and serverless architectures.
+## 📌 Topics Covered
 
-**Container Security:** Securing containers on AWS, best practices for using Amazon EKS (Elastic Kubernetes Service) and ECS (Elastic Container Service).
+We cover a broad and evolving range of topics, including:
 
-**Network Security:** Configuring and optimizing VPC settings, network ACLs, security groups, and VPN connections.
+### 🔐 Cybersecurity Fundamentals
 
-**Compliance in AWS:** Overview of compliance frameworks relevant to AWS, and strategies for achieving and maintaining compliance.
+* Secure architecture design
+* Defense-in-depth strategies
+* Risk management principles
 
-**Security Automation:** Utilizing AWS CloudFormation, AWS Config, and AWS Lambda for automating security processes.
+### ☁️ Cloud Security
 
-**DevSecOps:** Integrating security into DevOps processes, implementing security checks in CI/CD pipelines.
+* Multi-cloud security strategies
+* Zero-trust architecture
+* Identity and access management
+* Cloud-native security controls
 
-**Multi-Account Security:** Strategies for securing multiple AWS accounts, managing cross-account access, and implementing a secure account structure.
+### 🛡️ Data Protection & Privacy
 
-**Security Best Practices:** Comprehensive overview of security best practices for designing, deploying, and managing applications on AWS.
+* Encryption (in transit & at rest)
+* Privacy engineering
+* AI data governance
+* Secure data pipelines
 
-**AWS Security Services Deep Dive:** In-depth exploration of specific AWS security services, such as AWS WAF, AWS Shield, and others.
+### 🤖 AI & Generative AI Security
 
-**Threat Intelligence:** Understanding and leveraging threat intelligence sources to enhance AWS security.
+* Prompt injection attacks
+* Model poisoning
+* Adversarial machine learning
+* Data leakage in GenAI systems
+* Secure LLM & AI agent deployment
+* AI red teaming
+* Responsible AI & governance
 
-**Third-Party Security Tools:** Overview and implementation of third-party security tools that complement AWS security services.
+### 🚨 Incident Response & Threat Detection
 
-**Security in Emerging Technologies:** Exploring security considerations for emerging technologies like machine learning and IoT in AWS.
+* Detection engineering
+* Logging & monitoring
+* Threat intelligence
+* Real-world attack analysis
+
+### ⚙️ DevSecOps & Automation
+
+* CI/CD security integration
+* Policy-as-code
+* Infrastructure-as-code security
+* Security automation
+
+### 🐳 Container & Kubernetes Security
+
+* Container runtime protection
+* Kubernetes security best practices
+* Cloud-native workload protection
+
+### 📜 Compliance & Governance
+
+* Regulatory frameworks
+* AI governance models
+* Security compliance strategies
+
+---
+
+## 🌏 Our Mission
+
+To build a strong APAC community focused on securing AI-driven systems and modern cloud infrastructure through collaboration, knowledge sharing, and practical defense strategies.
+
+---
+
+**Let’s learn, collaborate, and secure the future together. 🚀**
